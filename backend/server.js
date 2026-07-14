@@ -8,6 +8,10 @@ import orderRoutes from "./routes/orderRoutes.js";
 import { notFound, errorHandler } from "./middleware/errorHandler.js";
 
 dotenv.config();
+dotenv.config();
+
+console.log(process.env.MONGO_URI);
+
 connectDB();
 
 const app = express();
